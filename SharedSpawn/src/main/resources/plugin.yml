@@ -1,0 +1,12 @@
+name: SharedSpawn
+version: '${project.version}'
+main: com.example.sharedspawn.SharedSpawn
+api-version: '1.20'
+commands:
+  공동스폰초기화:
+    description: 공동 스폰 지점 초기화
+    permission: sharedspawn.reset
+permissions:
+  sharedspawn.reset:
+    description: 공동 스폰 지점 초기화 권한
+    default: op
